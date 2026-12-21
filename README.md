@@ -91,3 +91,9 @@ If you'd like to contribute code, please take a moment to read the [contributing
 Windows 10 N editions require the Media Feature Pack to run Unigram.
 
 To install it, open `Settings > Apps and Features > Add a feature`, find and select `Media Feature Pack`, and install it. Restart Windows once the installation is complete.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
